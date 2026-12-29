@@ -40,7 +40,7 @@ I follow curiosity the way sailors follow a lighthouse, one clear light at a tim
 | Area | What I work with |
 | :--- | :--- |
 | **Agentic AI** | LangGraph state graphs, self-correcting loops with retry limits, human-in-the-loop pauses, query classification, structured planning, web-search tool use, long-term memory with MongoDB and Voyage embeddings, OpenAI models |
-| **Backend** | FastAPI services, JWT authentication, MongoDB, atomic transactions with rollback, background jobs with SQLite checkpoints, Streamlit front ends |
+| **Backend** | FastAPI services, JWT authentication, PostgreSQL, MongoDB, atomic transactions with rollback, background jobs with checkpoints, Streamlit front ends |
 | **Cloud and Security** | AWS Lambda sandboxes, S3, EC2 deployment with IAM roles, least-privilege IAM policies, AES-GCM encryption at rest, Secrets Manager |
 | **Data** | pandas, NumPy, data profiling, schema validation, automated cleaning pipelines |
 | **Machine Learning** | TensorFlow and Keras, decoder-only Transformer built from scratch, face recognition and anti-spoofing with DeepFace |
