@@ -52,7 +52,7 @@ I follow curiosity the way sailors follow a lighthouse, one clear light at a tim
 
 | Project | What it does | Technologies |
 | :--- | :--- | :--- |
-| [**Twiggy**](https://github.com/rutangpatel/Twiggy) | Food delivery service that AI assistants can order from, through an MCP server or its own chat agent, Genie. Allergen, diet and order-confirmation rules are enforced in the API, not just the prompt. [Live app](https://twiggy-drab.vercel.app) | LangGraph, MCP, FastAPI, Postgres, React |
+| [**Twiggy**](https://github.com/rutangpatel/Twiggy) | Food delivery service that AI assistants can order from, through an MCP server or its own chat agent, Genie. Allergen, diet and order-confirmation rules are enforced in the API, not just the prompt. | LangGraph, MCP, FastAPI, Postgres, React |
 | [**Makelele**](https://github.com/rutangpatel/Makelele) | Data-cleaning agent. Plans the transformations, writes pandas code, runs it in an isolated Lambda sandbox, validates the result against your schema and fixes its own code until it passes or asks you. Files are encrypted at rest. | LangGraph, FastAPI, Streamlit, AWS Lambda, S3 |
 | [**Socrates**](https://github.com/rutangpatel/ai-researcher) | Multi-model research agent with query classification, structured planning, web search through Tavily and long-term memory. | LangGraph, LangChain, MongoDB, Voyage |
 | [**Radix**](https://github.com/rutangpatel/Radix) | Peer-to-peer payment backend with face-recognition payments, anti-spoofing, JWT authentication and atomic transactions with rollback. | FastAPI, MongoDB, DeepFace |
